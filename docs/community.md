@@ -28,6 +28,7 @@
 ## {{ icons.telegram }} Telegram { #telegram }
 - New Voice lab: [{{ icons.link }}](https://telegram.me/+m0rXsTRbH4A1MWJl) [{{ icons.link }}](https://telegram.me/joinchat/P8X8LBuTrjveEDoMn7KzVQ)
 - Backlight Town 逆光小鎮: [{{ icons.link }}](https://forms.gle/jagHaEqpWWzwQZHk7) [{{ icons.facebook }}](https://www.facebook.com/61571690964724) [{{ icons.twitter }}](https://x.com/backlighttown)
+- 糖果小城 [{{ icons.link }}](https://t.me/+ERE1OYNDeGBiZDZl)
 
 ## {{ icons.discord }} Discord { #discord }
 - Transmutation: [{{ icons.link }}](https://discord.com/invite/hA69mbpF5r)

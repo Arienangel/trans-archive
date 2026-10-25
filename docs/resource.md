@@ -85,6 +85,7 @@
 - 2025/07 Moli’s 猫娘日记: [{{ icons.telegram }}](https://telegram.me/MoliLanxi)
 - 2025/11 surgery_with_dr_sutin.log: [{{ icons.telegram }}](https://telegram.me/WindySRS)
 - 2026/06 Rika的SRS随笔小记: [{{ icons.telegram }}](https://telegram.me/rika230909)
+- 雫丶Shizuku🏳️‍⚧️DUCEXY SRS日记: [{{ icons.telegram }}](https://telegram.me/+BWAHmodoTuNhNTU1)
 - srs泰国-布林: [{{ icons.link }}](https://pizyj.notion.site/)
 
 ### Kamol { #srs-kamol }
@@ -143,6 +144,7 @@
 - SRS - Sex Reassignment Surgery (Chalterra): [{{ icons.archive }}](https://web.archive.org/web/20150510204732/http://ameblo.jp:80/chalterra77/entry-11948268399.html)
 - MTF SRS術後心情閒聊、FFS諮詢心得: [{{ icons.ptt }}](https://www.ptt.cc/bbs/transgender/M.1651001522.A.E38.html)
 - 2026/07 纽约免费SRS-0深度: [{{ icons.telegram }}](https://telegram.me/NewYorkFreeSRS)
+- 2026/08 檬檬的srs日记: [{{ icons.telegram }}](https://telegram.me/srsmengmeng)
 - FTM手術心得: [{{ icons.ptt }}](https://www.ptt.cc/bbs/transgender/M.1667722916.A.E99.html)
 - 住院前的準備清單-摘除手術: [{{ icons.dcard }}](https://www.dcard.tw/f/trans/p/242487733)
 - My Top Surgery Experience: [{{ icons.dcard }}](https://www.dcard.tw/f/trans/p/241450350)

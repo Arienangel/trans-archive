@@ -17,4 +17,4 @@
 
 ## 授權條款
 - 程式碼與設定檔 (`.css`, `.py`, `.toml`, `.yml`, `Dockerfile` 等) 採用 **MIT License**
-- 文件內容 (`docs/*.md` 等) 採用 **CC BY-SA 4.0**
+- 文件內容 (`docs/*.md` 等) 採用 **CC BY-NC-SA 4.0**

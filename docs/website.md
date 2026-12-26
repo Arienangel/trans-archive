@@ -18,7 +18,7 @@
 - GisneyLand 風城部屋: [{{ icons.link }}](http://www.gisneyland.org/) [{{ icons.facebook }}](https://www.facebook.com/GisneyLandHSC/)
 - GisneyLand 諸羅部屋: [{{ icons.facebook }}](https://www.facebook.com/GisneyLandChiaYi/)
 - GisneyLand 紅樓部屋: [{{ icons.facebook }}](https://www.facebook.com/GisneyLand.Redhouse/)
-- 台灣性別不明關懷協會: [{{ icons.link }}](https://www.istscare.org/) [{{ icons.facebook }}](https://www.facebook.com/istscareTW/)
+- 台灣性別不明行動聯盟: [{{ icons.link }}](https://www.istscare.org/) [{{ icons.facebook }}](https://www.facebook.com/istscareTW/)
 - 台灣友善跨性別展望協會 : [{{ icons.facebook }}](https://www.facebook.com/TFT331)
 - 台灣性/別不羈充電站 : [{{ icons.facebook }}](https://www.facebook.com/twgendermisfits/)
 - 酷兒翻越: [{{ icons.link }}](https://www.queermargins.tw/) [{{ icons.facebook }}](https://www.facebook.com/twqueermargins/)
@@ -36,7 +36,7 @@
 - Gender Dysphoria Bible: [{{ icons.link }}](https://genderdysphoria.fyi/) [{{ icons.git }}](https://github.com/GenderDysphoria/GenderDysphoria.fyi/)
 - Transgender Lost Years: [{{ icons.git }}](https://github.com/KristallWang/Transgender-lost-years)
 - RLE Wiki: [{{ icons.link }}](https://rle.wiki/) [{{ icons.git }}](https://github.com/project-trans/RLE-wiki/)
-- MtF HRT 资料: [{{ icons.archive }}](https://web.archive.org/web/20251116203819/https://docs.hrt.guide/) [{{ icons.git }}](https://github.com/BBleae/hrt-book/) [{{ icons.googledrive }}](https://docs.google.com/presentation/d/1PzE-rmtwBMOrgXcsI_RIDAKTUIe3fx5h-PmEbzRgBBA)
+- MtF HRT 资料: [{{ icons.archive }}](https://web.archive.org/web/20251116203819/https://docs.hrt.guide/) [{{ icons.googledrive }}](https://docs.google.com/presentation/d/1PzE-rmtwBMOrgXcsI_RIDAKTUIe3fx5h-PmEbzRgBBA)
 - Trans Voice Wiki
     - 中文: [{{ icons.link }}](https://transvoice-wiki.pages.dev/) [{{ icons.git }}](https://github.com/trans-archive/TransVoice-Wiki/)
     - English: [{{ icons.link }}](https://wiki.sumianvoice.com/) [{{ icons.git }}](https://github.com/SumianVoice/TransVoice-Wiki/)

@@ -19,6 +19,7 @@
     - saina.chat: [{{ icons.link }}](https://saina.chat/)
     - Voice Presentation Analyzer: [{{ icons.link }}](https://shusei.github.io/vpa/)
     - Voice Tools (Alpha): [{{ icons.link }}](https://voice.hydev.org/)
+    - Hertziness: [{{ icons.link }}](https://voice.hertz.page/)
 - Voice app
     - Spectroid: [{{ icons.googleplay }}](https://play.google.com/store/apps/details?id=org.intoorbit.spectrum)
     - Voice Tools: [{{ icons.googleplay }}](https://play.google.com/store/apps/details?id=com.DevExtras.VoiceTools)
@@ -85,6 +86,7 @@
 - 2025/07 Moli’s 猫娘日记: [{{ icons.telegram }}](https://telegram.me/MoliLanxi)
 - 2025/11 surgery_with_dr_sutin.log: [{{ icons.telegram }}](https://telegram.me/WindySRS)
 - 2026/06 Rika的SRS随笔小记: [{{ icons.telegram }}](https://telegram.me/rika230909)
+- 2026/11 小蝶の破茧成蝶: [{{ icons.telegram }}](https://telegram.me/+EzFcr7qNGxljMjE1)
 - 雫丶Shizuku🏳️‍⚧️DUCEXY SRS日记: [{{ icons.telegram }}](https://telegram.me/+BWAHmodoTuNhNTU1)
 - srs泰国-布林: [{{ icons.link }}](https://pizyj.notion.site/)
 
@@ -93,6 +95,7 @@
 - 2022/01 Gogo变成猫猫了——SRS日志: [{{ icons.link }}](https://blog.gogo.moe/gogo_became_a_cat/)
 - 2024/02 kamol 0深进店体验: [{{ icons.telegram }}](https://telegram.me/kamolzerodepthexperience)
 - 2025/03 静静的变（橘）猫日记: [{{ icons.telegram }}](https://telegram.me/miaomiao202503010)
+- 2026/10 畅通无阻 kamol srs记忆碎片存储: [{{ icons.telegram }}](https://telegram.me/+2I20yyd2ZOQ5ZGZl)
 
 ### Thiti { #srs-thiti }
 - 2022/08 千叶的srs及陪别人做手术记录: [{{ icons.telegram }}](https://telegram.me/chibars)
@@ -107,6 +110,7 @@
     - 泰國SRS 術後一週週記心得: [{{ icons.dcard }}](https://www.dcard.tw/f/trans/p/242589542)
     - 泰國SRS 術後2週後術後心得: [{{ icons.dcard }}](https://www.dcard.tw/f/trans/p/242692643)
 - 2024/12 泰国WIH医院Chettawut医生零深srs手术: [{{ icons.telegram }}](https://telegram.me/+NIUeFzFPx4w3YTM1)
+- 2026/12 文文的WIH手术记录: [{{ icons.telegram }}](https://telegram.me/+3PHtTrL0-Z83NWJl)
 
 ### Suporn { #srs-suporn }
 - Calendar (Suporn Clinic): [{{ icons.link }}](https://supornclinic.com/calendar/)
@@ -135,6 +139,7 @@
 - chest wall contouring surgery: [{{ icons.youtube }}](https://www.youtube.com/watch?v=hmEJyWzMDG8)
 - 臺灣SRS 2023手術分享與過程紀錄: [{{ icons.dcard }}](https://www.dcard.tw/f/trans/p/252950778)
 - [心得] SRS住院中，簡單的記錄一下: [{{ icons.ptt }}](https://www.ptt.cc/bbs/transgender/M.1661494825.A.373.html)
+- MTF SRS手術日記分享: [{{ icons.dcard }}](https://www.dcard.tw/f/trans/p/262465972)
 
 ### 陳柏諺 { #srs-PoYenChen }
 - 陳柏諺醫師跨性別手術札記 性別重置手術: [{{ icons.link }}](https://chenpoyen.com/)
@@ -143,8 +148,9 @@
 - 台北榮總SRS手術分享: [{{ icons.dcard }}](https://www.dcard.tw/f/trans/p/257365690)
 - SRS - Sex Reassignment Surgery (Chalterra): [{{ icons.archive }}](https://web.archive.org/web/20150510204732/http://ameblo.jp:80/chalterra77/entry-11948268399.html)
 - MTF SRS術後心情閒聊、FFS諮詢心得: [{{ icons.ptt }}](https://www.ptt.cc/bbs/transgender/M.1651001522.A.E38.html)
-- 2026/07 纽约免费SRS-0深度: [{{ icons.telegram }}](https://telegram.me/NewYorkFreeSRS)
+- 2026/07 纽约免费SRS-0深度: [{{ icons.telegram }}](https://telegram.me/NewYork33958)
 - 2026/08 檬檬的srs日记: [{{ icons.telegram }}](https://telegram.me/srsmengmeng)
+- 八大处SRS病历开源总结篇: [{{ icons.twitter }}](https://x.com/hoshinemu123/status/2132146424213372929)
 - FTM手術心得: [{{ icons.ptt }}](https://www.ptt.cc/bbs/transgender/M.1667722916.A.E99.html)
 - 住院前的準備清單-摘除手術: [{{ icons.dcard }}](https://www.dcard.tw/f/trans/p/242487733)
 - My Top Surgery Experience: [{{ icons.dcard }}](https://www.dcard.tw/f/trans/p/241450350)

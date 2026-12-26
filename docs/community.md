@@ -28,7 +28,7 @@
 ## {{ icons.telegram }} Telegram { #telegram }
 - New Voice lab: [{{ icons.link }}](https://telegram.me/+m0rXsTRbH4A1MWJl) [{{ icons.link }}](https://telegram.me/joinchat/P8X8LBuTrjveEDoMn7KzVQ)
 - Backlight Town 逆光小鎮: [{{ icons.link }}](https://forms.gle/jagHaEqpWWzwQZHk7) [{{ icons.facebook }}](https://www.facebook.com/61571690964724) [{{ icons.twitter }}](https://x.com/backlighttown)
-- 糖果小城 [{{ icons.link }}](https://t.me/+ERE1OYNDeGBiZDZl)
+- 糖果小城 [{{ icons.link }}](https://telegram.me/+MbloQwGusE02YzU1)
 
 ## {{ icons.discord }} Discord { #discord }
 - Transmutation: [{{ icons.link }}](https://discord.com/invite/hA69mbpF5r)
@@ -36,6 +36,7 @@
 - 台灣跨性別俱樂部: {{ icons.unknown }}
 - 台灣MTF聚集地: [{{ icons.link }}](https://discord.com/invite/5kdGYrtfpW)
 - 偽聲小基地: [{{ icons.link }}](https://discord.com/invite/MwuHBpJwrz)
+- KiriyoX跨元發展聯盟: [{{ icons.link }}](https://discord.gg/ZGwTD4u87j)
 - Project Trans Community: [{{ icons.link }}](https://discord.com/invite/vARta64sBq)
 - Spectrum: [{{ icons.link }}](http://discord.com/invite/lgbtq)
 

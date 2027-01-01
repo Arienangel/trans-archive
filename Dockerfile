@@ -1,17 +1,14 @@
-FROM docker.io/library/python:3.14-alpine AS builder
+FROM docker.io/library/node:26-alpine AS builder
 
 WORKDIR /app
-COPY requirements.txt /app/
-RUN pip install --no-cache-dir -r requirements.txt
+COPY package.json package-lock.json ./
+RUN npm ci
 
 COPY . /app
-ARG SITE_URL
-ARG REPO_URL
-ARG EDIT_URI
-RUN mkdocs build
+RUN npm run docs:build
 
 FROM docker.io/library/nginx:mainline-alpine-slim
 
-COPY --from=builder /app/site /usr/share/nginx/html
+COPY --from=builder /app/docs/.vitepress/dist /usr/share/nginx/html
 CMD ["nginx", "-g", "daemon off;"]
 EXPOSE 80

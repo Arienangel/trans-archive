@@ -16,5 +16,5 @@
 - 本專案僅供資訊參考使用，使用相關醫療或法律資訊前，請務必諮詢專業人士或官方機構
 
 ## 授權條款
-- 程式碼與設定檔 (`.css`, `.py`, `.toml`, `.yml`, `Dockerfile` 等) 採用 **MIT License**
+- 程式碼與設定檔 (`.css`, `.mts`, `.ts`, `.js`, `.vue`, `.yml`, `Dockerfile` 等) 採用 **MIT License**
 - 文件內容 (`docs/*.md` 等) 採用 **CC BY-NC-SA 4.0**

@@ -4,10 +4,6 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-      args:
-        - SITE_URL=${SITE_URL}
-        - REPO_URL=${REPO_URL}
-        - EDIT_URI=${EDIT_URI}
     container_name: trans-archive
     restart: unless-stopped
     ports:
